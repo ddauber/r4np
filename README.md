@@ -8,6 +8,7 @@
 [![R-CMD-check](https://github.com/ddauber/r4np/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ddauber/r4np/actions/workflows/R-CMD-check.yaml)
 [![Codecov test
 coverage](https://codecov.io/gh/ddauber/r4np/graph/badge.svg)](https://app.codecov.io/gh/ddauber/r4np)
+[![r-universe](https://ddauber.r-universe.dev/r4np/badges/version)](https://ddauber.r-universe.dev/r4np)
 [![R4NP-Book](https://img.shields.io/badge/R4NP-lightgrey)](https://r4np.com)
 [![RStudio
 community](https://img.shields.io/badge/community-teaching-blue?style=social&logo=rstudio&logoColor=75AADB)](https://community.rstudio.com/c/teaching)
