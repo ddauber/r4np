@@ -5,7 +5,17 @@ The `r4np` package is the companion for the book [R For Non-Programmers
 
 ## Installation
 
-Install this package straight from [GitHub](https://github.com/) with:
+Install the latest version from
+[R-universe](https://ddauber.r-universe.dev/r4np), which provides
+pre-built binaries for Windows and macOS (no compiling needed):
+
+``` r
+
+install.packages("r4np", repos = c("https://ddauber.r-universe.dev", "https://cloud.r-project.org"))
+```
+
+Alternatively, install the development version from
+[GitHub](https://github.com/ddauber/r4np):
 
 ``` r
 
