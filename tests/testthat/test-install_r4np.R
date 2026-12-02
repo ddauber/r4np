@@ -152,6 +152,9 @@ test_that("install_r4np does nothing when everything is up to date", {
 })
 
 test_that("install_r4np warns about packages that could not be installed", {
+  # The message shows the CRAN mirror; pin it so the snapshot does not depend
+  # on the machine (CI runners use "https://cloud.R-project.org")
+  withr::local_options(repos = c(CRAN = "https://cloud.r-project.org"))
   local_fake_install(fail = c("lavaan", "gradethis"))
 
   expect_snapshot(result <- install_r4np())
