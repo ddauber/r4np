@@ -19,11 +19,11 @@ A data frame with 5982 rows and 3 variables:
 
 - distance:
 
-  Distance covered while 'Trick-or-treating'
+  Distance covered while 'trick-or-treating'
 
 - country:
 
-  Participants country of residence
+  Participant's country of residence ("GER", "UK" or "US")
 
 ## Source
 

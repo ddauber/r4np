@@ -1,7 +1,7 @@
 # Salary, Work experience, and Mindfulness (SWM)
 
 This dataset contains information about employees' salary, their working
-experience and time spend on mindfulness practices.
+experience and the time they spent on mindfulness practices.
 
 ## Usage
 

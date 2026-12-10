@@ -2,10 +2,10 @@
 
 A dataset containing information about students' *social integration
 (si)* experience at their Higher Education Institutions and their
-*communication skills (cs)* development. For *cs*, scores of 'actualy
-experience' and 'importance to me' are available. This dataset only
-contains a random sample of 300 observations out of well over 12,000
-students as of August 2021.
+*communication skills (cs)* development. For *cs*, scores for both
+'actual experience' (`_exp`) and 'importance to me' (`_imp`) are
+available. This dataset only contains a random sample of 300
+observations out of well over 12,000 students as of August 2021.
 
 ## Usage
 
@@ -23,11 +23,12 @@ A data frame with 300 rows and 12 variables:
 
 - gender:
 
-  *Gender of participant*
+  *Gender of participant ("Female", "Male" or "Prefer not to say")*
 
 - level_of_study:
 
-  *Degree level at the time of the research project*
+  *Degree level at the time of the research project ("UG", "PGT", "PGR"
+  or "Other")*
 
 - si_socialise_with_people_exp:
 
@@ -57,8 +58,9 @@ A data frame with 300 rows and 12 variables:
 
 - cs_learn_different_styles_imp:
 
-  *Extent to which participants learn about other students communication
-  styles (importance)* \| 1 ("not at all") to 6 ("very much")
+  *Extent to which participants learn about other students'
+  communication styles (importance)* \| 1 ("not at all") to 6 ("very
+  much")
 
 - cs_explain_ideas_exp:
 
@@ -72,8 +74,9 @@ A data frame with 300 rows and 12 variables:
 
 - cs_learn_different_styles_exp:
 
-  *Extent to which participants learn about other students communication
-  styles (experience)* \| 1 ("not at all") to 6 ("very much")
+  *Extent to which participants learn about other students'
+  communication styles (experience)* \| 1 ("not at all") to 6 ("very
+  much")
 
 ## Source
 

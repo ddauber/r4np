@@ -3,7 +3,9 @@
 The EQLS dataset is a pan-European survey that captures both the
 objective conditions of citizens' lives (e.g., employment, income,
 health) and their subjective perceptions, including life satisfaction
-and happiness.
+and happiness. This dataset contains one row per country with the mean
+scores of selected variables from
+[`eqls_2011`](https://ddauber.github.io/r4np/reference/eqls_2011.md).
 
 ## Usage
 
@@ -13,28 +15,31 @@ eqls_country_2011
 
 ## Format
 
-A data frame with 32 rows and 5 variables:
+A data frame with 31 rows and 5 variables:
 
 - country_name:
 
-  Name of country participants resides in.
+  Name of the country.
 
 - trust_people:
 
-  Item: *Would you say that most people can be trusted?* \| 1 ("You
-  cannot be too careful") to 10 = ("Most people can be trusted").
+  Mean of the item *Would you say that most people can be trusted?* \| 1
+  ("You cannot be too careful") to 10 ("Most people can be trusted").
 
 - sei:
 
-  Social Exclusion Index
+  Mean Social Exclusion Index \| 1 to 5. A higher score implies greater
+  social exclusion.
 
 - mwbi:
 
-  WHO-5 mental wellbeing index
+  Mean WHO-5 mental wellbeing index \| 0 to 100. A higher score implies
+  better mental wellbeing.
 
 - wlbc:
 
-  Work-life balance conflict
+  Mean work-life balance conflict \| 1 (low conflict) to 3 (high
+  conflict).
 
 ## Source
 

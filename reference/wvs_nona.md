@@ -1,6 +1,10 @@
-# World Value Survey *(Extract)*
+# World Values Survey *(Extract, cleaned)*
 
-A cleaned version of the *wvs* dataset.
+A cleaned version of the
+[`wvs`](https://ddauber.github.io/r4np/reference/wvs.md) dataset.
+Variable names follow a consistent style, categorical variables are
+stored as factors, the participant ID has been removed, and the dataset
+contains no missing values.
 
 ## Usage
 
@@ -14,11 +18,11 @@ A data frame with 8564 rows and 6 variables:
 
 - country:
 
-  *Country name, partially abbreviated*
+  *Country of the participant*
 
 - gender:
 
-  *Gender of participant*
+  *Gender of participant ("female" or "male")*
 
 - age:
 
@@ -26,7 +30,7 @@ A data frame with 8564 rows and 6 variables:
 
 - relationship_status:
 
-  *Relationship status of participants*
+  *Relationship status of participant*
 
 - freedom_of_choice:
 
@@ -39,9 +43,9 @@ A data frame with 8564 rows and 6 variables:
 - satisfaction:
 
   Item: *All things considered, how satisfied are you with your life as
-  a whole these days? \| 1 (“completely dissatisfied”) to 10
-  (“completely satisfied”)*
+  a whole these days? \| 1 ("completely dissatisfied") to 10
+  ("completely satisfied")*
 
 ## Source
 
-World Value Survey (WVS) (<https://www.worldvaluessurvey.org>)
+World Values Survey (WVS) (<https://www.worldvaluessurvey.org>)

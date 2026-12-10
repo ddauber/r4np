@@ -1,7 +1,7 @@
-# World Value Survey *(Extract)*
+# World Values Survey *(Extract)*
 
-A dataset which contains selected data from the World Value Survey. This
-data was obtained in October 2020.
+A dataset which contains selected data from the World Values Survey for
+six countries. This data was obtained in October 2020.
 
 ## Usage
 
@@ -19,11 +19,11 @@ A data frame with 8564 rows and 7 variables:
 
 - Country name:
 
-  *Country name, partially abbreviated*
+  *Country of the participant*
 
 - Gender:
 
-  *Gender of participant*
+  *Gender of participant \| 0 = male, 1 = female*
 
 - Age:
 
@@ -31,7 +31,7 @@ A data frame with 8564 rows and 7 variables:
 
 - relationship_status:
 
-  *Relationship status of participants*
+  *Relationship status of participant*
 
 - Freedom.of.Choice:
 
@@ -44,9 +44,13 @@ A data frame with 8564 rows and 7 variables:
 - Satisfaction-with-life:
 
   Item: *All things considered, how satisfied are you with your life as
-  a whole these days? \| 1 (“completely dissatisfied”) to 10
-  (“completely satisfied”)*
+  a whole these days? \| 1 ("completely dissatisfied") to 10
+  ("completely satisfied")*
+
+The variable names are deliberately inconsistent (spaces, dots, hyphens
+and capital letters) so that they can be used to practise cleaning
+column names. Some variables contain missing values.
 
 ## Source
 
-World Value Survey (WVS) (<https://www.worldvaluessurvey.org>)
+World Values Survey (WVS) (<https://www.worldvaluessurvey.org>)

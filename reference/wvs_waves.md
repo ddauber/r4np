@@ -1,7 +1,8 @@
-# World Value Survey (Waves)
+# World Values Survey (Waves)
 
-A dataset excerpt from the World Value Survey including 3 countries over
-7 waves of data collection.
+A dataset excerpt from the World Values Survey including 3 countries
+(Argentina, Japan and Mexico) over 7 waves of data collection. For each
+country and wave, 100 respondents were randomly selected.
 
 ## Usage
 
@@ -15,21 +16,24 @@ A data frame with 2100 rows and 5 variables:
 
 - id:
 
-  Unique ID for each participant
+  Identifier for each respondent within a country (1-100 for Argentina,
+  101-200 for Japan, 201-300 for Mexico). Each wave surveyed different
+  people, so the same `id` in different waves does not refer to the same
+  person.
 
 - wave:
 
-  Random names created with `randomName` package
+  Wave of data collection ("w1" to "w7")
 
 - country:
 
-  Defines whether a test was performed before or after training
+  Three-letter country code ("ARG", "JPN" or "MEX")
 
 - satisfaction:
 
   Item: *All things considered, how satisfied are you with your life as
-  a whole these days? \| 1 (“completely dissatisfied”) to 10
-  (“completely satisfied”)*
+  a whole these days? \| 1 ("completely dissatisfied") to 10
+  ("completely satisfied")*
 
 - freedom_of_choice:
 
@@ -41,5 +45,5 @@ A data frame with 2100 rows and 5 variables:
 
 ## Source
 
-World Value Survey (WVS). Data retrieve from
+World Values Survey (WVS). Data retrieved from
 <https://www.worldvaluessurvey.org>

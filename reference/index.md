@@ -25,7 +25,7 @@
   Student Life (Open comments)
 
 - [`covid`](https://ddauber.github.io/r4np/reference/covid.md) :
-  COVID-19 DATA
+  COVID-19 data
 
 - [`eqls_2011`](https://ddauber.github.io/r4np/reference/eqls_2011.md) :
   European Quality of Life Survey Time Series (2011 only)
@@ -67,18 +67,18 @@
 
 - [`simpson`](https://ddauber.github.io/r4np/reference/simpson.md) :
 
-  Simpson's Paradox: A demonstration dataset *(random sample)*
+  Simpson's Paradox: A demonstration dataset *(simulated)*
 
 - [`swm`](https://ddauber.github.io/r4np/reference/swm.md) : Salary,
   Work experience, and Mindfulness (SWM)
 
 - [`wvs_nona`](https://ddauber.github.io/r4np/reference/wvs_nona.md) :
 
-  World Value Survey *(Extract)*
+  World Values Survey *(Extract, cleaned)*
 
 - [`wvs_waves`](https://ddauber.github.io/r4np/reference/wvs_waves.md) :
-  World Value Survey (Waves)
+  World Values Survey (Waves)
 
 - [`wvs`](https://ddauber.github.io/r4np/reference/wvs.md) :
 
-  World Value Survey *(Extract)*
+  World Values Survey *(Extract)*

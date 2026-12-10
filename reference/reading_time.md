@@ -1,7 +1,7 @@
 # Student Reading Time
 
-This dataset contains English comments by students about their study
-experiences at a fictitious university.
+This dataset contains the weekly reading time of students at different
+degree levels at a fictitious university.
 
 ## Usage
 
@@ -11,15 +11,15 @@ reading_time
 
 ## Format
 
-A data frame with 209 rows and 3 variable:
+A data frame with 1000 rows and 3 variables:
 
 - gender:
 
-  Gender of the participant
+  Gender of the participant ("female", "male" or "non-binary")
 
 - degree_level:
 
-  Degree level of participant
+  Degree level of the participant ("UG", "PGT" or "PGR")
 
 - min_reading:
 

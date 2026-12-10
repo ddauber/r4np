@@ -18,6 +18,10 @@ data on how people use, enjoy, and benefit from the natural environment in Engla
 
     <div id="navbar" class="collapse navbar-collapse ms-3">
       <ul class="navbar-nav me-auto"><li class="active nav-item"><a class="nav-link" href="../reference/index.html">Reference</a></li>
+<li class="nav-item dropdown">
+  <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
+  <ul class="dropdown-menu" aria-labelledby="dropdown-articles"><li><a class="dropdown-item" href="../articles/assumption-checks.html">Assumption checks</a></li>
+  </ul></li>
 <li class="nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
       </ul><ul class="navbar-nav"><li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json"></form></li>
@@ -47,10 +51,11 @@ data on how people use, enjoy, and benefit from the natural environment in Engla
     <div class="section level2">
     <h2 id="format">Format<a class="anchor" aria-label="anchor" href="#format"></a></h2>
     <p>A data frame with 3585 rows and 19 variables:</p><dl><dt>region</dt>
-<dd><p>Different regions in England where data was collected.</p></dd>
+<dd><p>Region in England where the participant lives.</p></dd>
 
 <dt>wave</dt>
-<dd><p>Data was collected in several waves. This provides opportunities to analyse data over time.</p></dd>
+<dd><p>Wave of data collection (e.g. "Wave 2 - April 2020"). Data was
+collected in several waves, which allows analysing data over time.</p></dd>
 
 <dt>time_in_green</dt>
 <dd><p>Item: <em>In the last 12 months, how often, on average have you spent free time
@@ -59,37 +64,37 @@ outside in green and natural spaces?</em></p></dd>
 <dt>ncs_easy_walking_distance</dt>
 <dd><p>Item: <em>How much do you agree or disagree with the following statements
 relating to green and natural spaces locally: Within easy walking distance.</em>
-| 1 ("Strongly disagree") to 5 = ("Strongly agree").</p></dd>
+| 1 ("Strongly disagree") to 5 ("Strongly agree").</p></dd>
 
 <dt>ncs_relax_unwind</dt>
 <dd><p>Item: <em>How much do you agree or disagree with the following statements relating
 to green and natural spaces locally: Places where I can relax and unwind.</em>
-| 1 ("Strongly disagree") to 5 = ("Strongly agree").</p></dd>
+| 1 ("Strongly disagree") to 5 ("Strongly agree").</p></dd>
 
 <dt>ncs_high_enough_standard</dt>
 <dd><p>Item: <em>How much do you agree or disagree with the following statements
 relating to green and natural spaces locally: A high enough standard to want
 to spend time in.</em>
-| 1 ("Strongly disagree") to 5 = ("Strongly agree").</p></dd>
+| 1 ("Strongly disagree") to 5 ("Strongly agree").</p></dd>
 
 <dt>imp_protect_environment</dt>
 <dd><p>Item: <em>How important is protecting the environment to you personally?</em>
-| 1 ("Not at all important") to 5 = ("Very important").</p></dd>
+| 1 ("Not at all important") to 5 ("Very important").</p></dd>
 
 <dt>concerned_damaging_environment</dt>
 <dd><p>Item: <em>How much do you agree or disagree with the following
 statement? I am concerned about damage to the natural environment.</em>
-| 1 ("Not at all important") to 5 = ("Very important").</p></dd>
+| 1 ("Strongly disagree") to 5 ("Strongly agree").</p></dd>
 
 <dt>pick_up_litter</dt>
 <dd><p>Item: <em>How often do you do the actions below when you have the opportunity?
 When I see litter, I pick it up.</em>
-| 1 ("Never") to 5 = ("Always / whenever I have the opportunity").</p></dd>
+| 1 ("Never") to 5 ("Always / whenever I have the opportunity").</p></dd>
 
 <dt>vote_political_party</dt>
 <dd><p>Item: <em>How often do you do the actions below when you have the opportunity?
 I vote for political parties with strong environmental policies</em>
-| 1 ("Never") to 5 = ("Always / whenever I have the opportunity").</p></dd>
+| 1 ("Never") to 5 ("Always / whenever I have the opportunity").</p></dd>
 
 <dt>change_lifestyle</dt>
 <dd><p>Item: <em>Are you going to make changes to your lifestyle to protect the environment
@@ -98,34 +103,36 @@ buying local food)?</em></p></dd>
 
 <dt>wb_lonely</dt>
 <dd><p>Item: <em>How often do you feel lonely?</em>
-| 1 ("Never") to 5 = ("Often / always").</p></dd>
+| 1 ("Never") to 5 ("Often / always").</p></dd>
 
 <dt>wb_satisfied</dt>
 <dd><p>Item: <em>Overall, how satisfied are you with your life nowadays?</em>
-| 1 ("Not at all") to 10 = ("Completely").</p></dd>
+| 0 ("Not at all") to 10 ("Completely").</p></dd>
 
 <dt>wb_worthwhile</dt>
 <dd><p>Item: <em>Overall, how worthwhile are the things you do in your life?</em>
-| 1 ("Not at all") to 10 = ("Completely").</p></dd>
+| 0 ("Not at all") to 10 ("Completely").</p></dd>
 
 <dt>wb_happy</dt>
 <dd><p>Item: <em>How happy were you feeling yesterday?</em>
-| 1 ("Not at all") to 10 = ("Completely").</p></dd>
+| 0 ("Not at all") to 10 ("Completely").</p></dd>
 
 <dt>wb_worried_anxious</dt>
 <dd><p>Item: <em>How anxious were you feeling yesterday?</em>
-| 1 ("Not at all") to 10 = ("Completely").</p></dd>
+| 0 ("Not at all") to 10 ("Completely").</p></dd>
 
 <dt>wb_worried_anxious_r</dt>
-<dd><p>This is the reverse-scored item for <code>wb_worried_anxious</code>.</p></dd>
+<dd><p>The reverse-scored version of <code>wb_worried_anxious</code>,
+i.e. <code>10 - wb_worried_anxious</code>.</p></dd>
 
 <dt>ncs</dt>
-<dd><p>Natural connectedness scale (latent variable based on <code>ncs</code> items).
-A higher score implies higher natural connectedness.</p></dd>
+<dd><p>Natural connectedness scale: the mean of the three <code>ncs_</code> items
+| 1 to 5. A higher score implies higher natural connectedness.</p></dd>
 
 <dt>wellbeing</dt>
-<dd><p>Wellbeing (latent variable based on <code>wb</code> items).
-A higher score implies higher wellbeing</p></dd>
+<dd><p>Wellbeing: the mean of <code>wb_satisfied</code>, <code>wb_worthwhile</code>,
+<code>wb_happy</code> and <code>wb_worried_anxious_r</code> | 0 to 10.
+A higher score implies higher wellbeing.</p></dd>
 
 
 </dl></div>
