@@ -8,7 +8,7 @@
 A data frame with 2149 rows and 21 variables:
 \describe{
 \item{area_name}{The area the data was collected from.}
-\item{region}{Regional categorisation of areas.}
+\item{region}{The region of England the area belongs to.}
 \item{year}{The year data was collected.}
 \item{activities_in_life_are_worthwhile}{The average score of respondents (16+) on how
 meaningful they find their life's activities.}
@@ -23,19 +23,19 @@ how they felt the day before.}
 \item{healthy_eating}{The percentage of adults (16+) who report eating five or more
 portions of fruit and vegetables on a 'usual day'.}
 \item{high_blood_pressure}{The percentage of people reporting high blood pressure
-(hypertension) - not based on GP records but survey responses.}
+(hypertension), based on survey responses rather than GP records.}
 \item{household_overcrowding}{The percentage of households considered overcrowded, based
 on a standard calculation comparing the number of required
 rooms to the actual number of rooms.}
-\item{life_expectancy}{Period life expectancy at birth is the average number of years a
+\item{life_expectancy}{Period life expectancy at birth, i.e. the average number of years a
 person born in a specific year and area would live if they experienced
 that area's current age-specific mortality rates throughout their life.}
 \item{life_satisfaction}{The average life satisfaction score of respondents aged 16 and over.}
 \item{low_level_crime}{The number of police-recorded low-level crimes per 1,000 people, with
 bicycle theft and shoplifting used as indicators of overall rates.}
 \item{mental_health_conditions}{The percentage of people reporting a mental health condition,
-such as depression or anxiety- not based on GP records but
-survey responses.}
+such as depression or anxiety, based on survey responses
+rather than GP records.}
 \item{overweight_and_obesity_in_adults}{The percentage of adults (18+) who are overweight or
 obese, based on self-reported height and weight in a survey.}
 \item{overweight_and_obesity_in_children}{The percentage of children in Reception (aged 4-5)
@@ -55,14 +55,14 @@ school Year 11).}
 }
 \source{
 Office for National Statistics (ONS), released 16 June 2023, ONS website, Health Index Scores, England,
-Url: \url{https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/datasets/healthindexscoresengland}.
+\url{https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/datasets/healthindexscoresengland}.
 }
 \usage{
 hie
 }
 \description{
-A selected range of variables from the the Health Index for England dataset, which is
-a comprehensive measure of national health, considering outcomes, behaviors, personal
+A selected range of variables from the Health Index for England dataset, which is
+a comprehensive measure of national health, considering outcomes, behaviours, personal
 circumstances, and environmental factors. It provides a single health score and allows
 detailed breakdowns by location and topic, facilitating comparisons over time.
 }

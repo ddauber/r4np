@@ -7,23 +7,25 @@
 \format{
 A data frame with 936 rows and 4 variables:
 \describe{
-\item{country}{Country of origin of participant}
-\item{code}{Country code related to the country-of-origin of participant}
-\item{year}{The year in which data was collected}
-\item{consumption}{Indicates the liters of pure alcohol consumed by
-individuals of 15+ years of age in the previous year.}
+\item{country}{Name of the country}
+\item{code}{Three-letter ISO 3166-1 country code}
+\item{year}{The year the data refers to}
+\item{consumption}{Total alcohol consumption per capita, i.e. litres of
+pure alcohol consumed per person aged 15 or older in
+that year.}
 }
 }
 \source{
-Multiple sources compiled by World Bank (2024) – processed by Our World in Data.
-“Total alcohol consumption per capita – In liters of pure alcohol, projected estimates,
-15+ years of age”, Url: \url{https://ourworldindata.org/alcohol-consumption}. World Health Organization (via World Bank),
-“World Development Indicators”, Url: \url{https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators}.
+Multiple sources compiled by World Bank (2024), processed by Our World in Data.
+"Total alcohol consumption per capita - In liters of pure alcohol, projected estimates,
+15+ years of age", \url{https://ourworldindata.org/alcohol-consumption}. World Health Organization (via World Bank),
+"World Development Indicators", \url{https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators}.
 }
 \usage{
 alcohol
 }
 \description{
-A dataset which contains information about alcohol consumption across various countries.
+A dataset which contains information about alcohol consumption across
+various countries in 2000, 2005, 2010, 2015 and 2019.
 }
 \keyword{datasets}

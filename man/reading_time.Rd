@@ -5,10 +5,10 @@
 \alias{reading_time}
 \title{Student Reading Time}
 \format{
-A data frame with 209 rows and 3 variable:
+A data frame with 1000 rows and 3 variables:
 \describe{
-\item{gender}{Gender of the participant}
-\item{degree_level}{Degree level of participant}
+\item{gender}{Gender of the participant ("female", "male" or "non-binary")}
+\item{degree_level}{Degree level of the participant ("UG", "PGT" or "PGR")}
 \item{min_reading}{Reading time per week measured in minutes}
 }
 }
@@ -19,6 +19,7 @@ Fictitious dataset created for educational purposes.
 reading_time
 }
 \description{
-This dataset contains English comments by students about their study experiences at a fictitious university.
+This dataset contains the weekly reading time of students at different
+degree levels at a fictitious university.
 }
 \keyword{datasets}

@@ -8,7 +8,7 @@
 A data frame with 614 rows and 6 variables:
 \describe{
 \item{area_name}{The area the data was collected from.}
-\item{year}{The year data was collected.}
+\item{year}{The year data was collected (2015 or 2021).}
 \item{feelings_of_anxiety}{The average anxiety score of respondents (16+) when asked
 how they felt the day before.}
 \item{happiness}{The average happiness score of respondents (16+) when asked
@@ -20,14 +20,14 @@ portions of fruit and vegetables on a 'usual day'.}
 }
 \source{
 Office for National Statistics (ONS), released 16 June 2023, ONS website, Health Index Scores, England,
-Url: \url{https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/datasets/healthindexscoresengland}.
+\url{https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandwellbeing/datasets/healthindexscoresengland}.
 }
 \usage{
 hie_15_21
 }
 \description{
-A selected range of variables from the the Health Index for England dataset, which is
-a comprehensive measure of national health, considering outcomes, behaviors, personal
+A selected range of variables from the Health Index for England dataset, which is
+a comprehensive measure of national health, considering outcomes, behaviours, personal
 circumstances, and environmental factors. It provides a single health score and allows
 detailed breakdowns by location and topic, facilitating comparisons over time. This
 dataset only contains data collected in 2015 and 2021.

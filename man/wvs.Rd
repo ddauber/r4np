@@ -3,33 +3,37 @@
 \docType{data}
 \name{wvs}
 \alias{wvs}
-\title{World Value Survey \emph{(Extract)}}
+\title{World Values Survey \emph{(Extract)}}
 \format{
 A data frame with 8564 rows and 7 variables:
 \describe{
 \item{Participant ID}{\emph{Unique identifier for each participant}}
-\item{Country name}{\emph{Country name, partially abbreviated}}
-\item{Gender}{\emph{Gender of participant}}
+\item{Country name}{\emph{Country of the participant}}
+\item{Gender}{\emph{Gender of participant | 0 = male, 1 = female}}
 \item{Age}{\emph{Age of participant at the time of data collection}}
-\item{relationship_status}{\emph{Relationship status of participants}}
+\item{relationship_status}{\emph{Relationship status of participant}}
 \item{Freedom.of.Choice}{Item: \emph{Some people feel they have completely
 free choice and control over their lives, while other people feel that
 what they do has no real effect on what happens to them. Indicate how much
 freedom of choice and control you feel you have over the way your life
 turns out | 1 ("no choice at all") to 10 ("a great deal of choice").}}
 \item{Satisfaction-with-life}{Item: \emph{All things considered, how satisfied
-are you with your life as a whole these days? | 1 (“completely dissatisfied”)
-to 10 (“completely satisfied”)}}
+are you with your life as a whole these days? | 1 ("completely dissatisfied")
+to 10 ("completely satisfied")}}
 }
+
+The variable names are deliberately inconsistent (spaces, dots, hyphens and
+capital letters) so that they can be used to practise cleaning column names.
+Some variables contain missing values.
 }
 \source{
-World Value Survey (WVS) (\url{https://www.worldvaluessurvey.org})
+World Values Survey (WVS) (\url{https://www.worldvaluessurvey.org})
 }
 \usage{
 wvs
 }
 \description{
-A dataset which contains selected data from the World Value Survey.
-This data was obtained in October 2020.
+A dataset which contains selected data from the World Values Survey for six
+countries. This data was obtained in October 2020.
 }
 \keyword{datasets}

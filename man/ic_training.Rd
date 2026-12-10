@@ -7,17 +7,31 @@
 \format{
 A data frame with 96 rows and 11 variables:
 \describe{
-\item{name}{Random names created with \code{randomName} package}
-\item{test}{Defines whether a test was performed before or after training}
-\item{communication}{Level of confidence in communication with people from diverse cultural backgrounds}
-\item{teamwork}{Level of confidence in working with people from diverse cultural backgrounds}
-\item{leadership}{Level of confidence in leading people from diverse cultural backgrounds}
-\item{communication2}{Factorised 'communication' with levels "yes and "no"}
-\item{teamwork2}{Factorised 'teamwork' with levels "yes and "no"}
-\item{leadership2}{Factorised 'leadership' with levels "yes and "no"}
-\item{communication3}{Factorised 'communication' with levels "high", "medium", and "low"}
-\item{teamwork3}{Factorised 'teamwork' with levels "high", "medium", and "low"}
-\item{leadership3}{Factorised 'leadership' with levels "high", "medium", and "low"}
+\item{name}{Random names created with the \code{randomNames} package}
+\item{test}{Defines whether a test was performed before ("pre_training")
+or after ("post_training") the training}
+\item{communication}{Level of confidence in communicating with people from
+diverse cultural backgrounds. Mean of several items
+| 1 (low) to 6 (high)}
+\item{teamwork}{Level of confidence in working with people from diverse
+cultural backgrounds. Mean of several items
+| 1 (low) to 6 (high)}
+\item{leadership}{Level of confidence in leading people from diverse
+cultural backgrounds. Mean of several items
+| 1 (low) to 6 (high)}
+\item{communication2}{'communication' as a factor with the levels "yes"
+(score of 3.5 or higher) and "no"}
+\item{teamwork2}{'teamwork' as a factor with the levels "yes" (score of 3.5
+or higher) and "no"}
+\item{leadership2}{'leadership' as a factor with the levels "yes" (score of
+3.5 or higher) and "no"}
+\item{communication3}{'communication' as a factor with the levels "high"
+(score of 5 or higher), "medium", and "low" (score of
+2 or lower)}
+\item{teamwork3}{'teamwork' as a factor with the levels "high" (score of 5
+or higher), "medium", and "low" (score of 2 or lower)}
+\item{leadership3}{'leadership' as a factor with the levels "high" (score
+of 5 or higher), "medium", and "low" (score of 2 or lower)}
 }
 }
 \source{
@@ -27,7 +41,8 @@ Research conducted at the University of Warwick (2018)
 ic_training
 }
 \description{
-A dataset which contains real-world pre- and post-training test scores for
-Intercultural Communication trainees. Participants names were replaced with random names.
+A dataset which contains real-world pre- and post-training test scores of 48
+Intercultural Communication trainees. Participants' names were replaced with
+random names.
 }
 \keyword{datasets}

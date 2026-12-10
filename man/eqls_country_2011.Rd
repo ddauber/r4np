@@ -5,14 +5,14 @@
 \alias{eqls_country_2011}
 \title{European Quality of Life Survey Time Series (2011 only, country aggregates)}
 \format{
-A data frame with 32 rows and 5 variables:
+A data frame with 31 rows and 5 variables:
 \describe{
-\item{country_name}{Name of country participants resides in.}
-\item{trust_people}{Item: \emph{Would you say that most people can be trusted?}
-| 1 ("You cannot be too careful") to 10 = ("Most people can be trusted").}
-\item{sei}{Social Exclusion Index}
-\item{mwbi}{WHO-5 mental wellbeing index}
-\item{wlbc}{Work-life balance conflict}
+\item{country_name}{Name of the country.}
+\item{trust_people}{Mean of the item \emph{Would you say that most people can be trusted?}
+| 1 ("You cannot be too careful") to 10 ("Most people can be trusted").}
+\item{sei}{Mean Social Exclusion Index | 1 to 5. A higher score implies greater social exclusion.}
+\item{mwbi}{Mean WHO-5 mental wellbeing index | 0 to 100. A higher score implies better mental wellbeing.}
+\item{wlbc}{Mean work-life balance conflict | 1 (low conflict) to 3 (high conflict).}
 }
 }
 \source{
@@ -24,8 +24,10 @@ SN: 7724, \doi{10.5255/UKDA-SN-7724-1}.
 eqls_country_2011
 }
 \description{
-The EQLS dataset is a pan-European survey that captures both the objective conditions of citizens'
-lives (e.g., employment, income, health) and their subjective perceptions, including life satisfaction
-and happiness.
+The EQLS dataset is a pan-European survey that captures both the objective
+conditions of citizens' lives (e.g., employment, income, health) and their
+subjective perceptions, including life satisfaction and happiness. This
+dataset contains one row per country with the mean scores of selected
+variables from \code{\link{eqls_2011}}.
 }
 \keyword{datasets}

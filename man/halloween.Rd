@@ -8,8 +8,8 @@
 A data frame with 5982 rows and 3 variables:
 \describe{
 \item{expenses}{Expenses related to Halloween candies}
-\item{distance}{Distance covered while 'Trick-or-treating'}
-\item{country}{Participants country of residence}
+\item{distance}{Distance covered while 'trick-or-treating'}
+\item{country}{Participant's country of residence ("GER", "UK" or "US")}
 }
 }
 \source{
@@ -19,7 +19,7 @@ Ripped from the dying hands of the Pumpkin Lord.
 halloween
 }
 \description{
-A dataset which contains data about Halloween consumer behaviour across the US,
-the UK and Germany.
+A dataset which contains data about Halloween consumer behaviour across the
+US, the UK and Germany.
 }
 \keyword{datasets}

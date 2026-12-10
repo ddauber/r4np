@@ -3,22 +3,24 @@
 \docType{data}
 \name{simpson}
 \alias{simpson}
-\title{Simpson's Paradox: A demonstration dataset \emph{(random sample)}}
+\title{Simpson's Paradox: A demonstration dataset \emph{(simulated)}}
 \format{
 A data frame with 300 rows and 3 variables:
 \describe{
-\item{performance}{\emph{Student's change in performance at school.}}
-\item{happiness}{\emph{Participant's change in happiness}}
-\item{group}{\emph{Group a participant belongs to, i.e. Teacher, Student, or Parent}}
+\item{performance}{\emph{Simulated change in performance}}
+\item{happiness}{\emph{Simulated change in happiness}}
+\item{group}{\emph{Group a participant belongs to ("Teacher", "Student" or "Parent")}}
 }
 }
 \source{
-Dataset created with \emph{correlation::simulate_simpson()}
+Dataset created with \code{correlation::simulate_simpson()}
 }
 \usage{
 simpson
 }
 \description{
-A dataset to demonstrate the Simpson's Paradox.
+A simulated dataset to demonstrate Simpson's Paradox: the relationship
+between \code{performance} and \code{happiness} within each group points in
+the opposite direction to the relationship across all groups combined.
 }
 \keyword{datasets}

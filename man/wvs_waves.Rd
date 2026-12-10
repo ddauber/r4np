@@ -3,16 +3,19 @@
 \docType{data}
 \name{wvs_waves}
 \alias{wvs_waves}
-\title{World Value Survey (Waves)}
+\title{World Values Survey (Waves)}
 \format{
 A data frame with 2100 rows and 5 variables:
 \describe{
-\item{id}{Unique ID for each participant}
-\item{wave}{Random names created with \code{randomName} package}
-\item{country}{Defines whether a test was performed before or after training}
+\item{id}{Identifier for each respondent within a country (1-100 for
+Argentina, 101-200 for Japan, 201-300 for Mexico). Each wave
+surveyed different people, so the same \code{id} in different
+waves does not refer to the same person.}
+\item{wave}{Wave of data collection ("w1" to "w7")}
+\item{country}{Three-letter country code ("ARG", "JPN" or "MEX")}
 \item{satisfaction}{Item: \emph{All things considered, how satisfied
-are you with your life as a whole these days? | 1 (“completely dissatisfied”)
-to 10 (“completely satisfied”)}}
+are you with your life as a whole these days? | 1 ("completely dissatisfied")
+to 10 ("completely satisfied")}}
 \item{freedom_of_choice}{Item: \emph{Some people feel they have completely
 free choice and control over their lives, while other people feel that
 what they do has no real effect on what happens to them. Indicate how much
@@ -21,13 +24,14 @@ turns out | 1 ("no choice at all") to 10 ("a great deal of choice").}}
 }
 }
 \source{
-World Value Survey (WVS). Data retrieve from \url{https://www.worldvaluessurvey.org}
+World Values Survey (WVS). Data retrieved from \url{https://www.worldvaluessurvey.org}
 }
 \usage{
 wvs_waves
 }
 \description{
-A dataset excerpt from the World Value Survey including 3 countries over 7 waves of data
-collection.
+A dataset excerpt from the World Values Survey including 3 countries
+(Argentina, Japan and Mexico) over 7 waves of data collection. For each
+country and wave, 100 respondents were randomly selected.
 }
 \keyword{datasets}

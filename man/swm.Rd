@@ -19,7 +19,7 @@ Fictitious dataset created for educational purposes.
 swm
 }
 \description{
-This dataset contains information about employees' salary, their working experience and time spend
-on mindfulness practices.
+This dataset contains information about employees' salary, their working
+experience and the time they spent on mindfulness practices.
 }
 \keyword{datasets}

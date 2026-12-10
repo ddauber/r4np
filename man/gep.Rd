@@ -8,8 +8,9 @@
 A data frame with 300 rows and 12 variables:
 \describe{
 \item{age}{\emph{Age of participant}}
-\item{gender}{\emph{Gender of participant}}
-\item{level_of_study}{\emph{Degree level at the time of the research project}}
+\item{gender}{\emph{Gender of participant ("Female", "Male" or "Prefer not to say")}}
+\item{level_of_study}{\emph{Degree level at the time of the research project
+("UG", "PGT", "PGR" or "Other")}}
 \item{si_socialise_with_people_exp}{\emph{Extent to which participants have opportunities to socialise with people from diverse cultural backgrounds}
 | 1 ("not at all") to 6 ("very much")}
 \item{si_supportive_friends_exp}{\emph{Extent to which participants have supportive friends with a diverse cultural background}
@@ -20,13 +21,13 @@ A data frame with 300 rows and 12 variables:
 | 1 ("not at all") to 6 ("very much")}
 \item{cs_find_clarification_imp}{\emph{Extent to which participants are able to clarify what others mean (importance)}
 | 1 ("not at all") to 6 ("very much")}
-\item{cs_learn_different_styles_imp}{\emph{Extent to which participants learn about other students communication styles (importance)}
+\item{cs_learn_different_styles_imp}{\emph{Extent to which participants learn about other students' communication styles (importance)}
 | 1 ("not at all") to 6 ("very much")}
 \item{cs_explain_ideas_exp}{\emph{Extent to which participants perceive improving in explaining ideas to others (experience)}
 | 1 ("not at all") to 6 ("very much")}
 \item{cs_find_clarification_exp}{\emph{Extent to which participants are able to clarify what others mean (experience)}
 | 1 ("not at all") to 6 ("very much")}
-\item{cs_learn_different_styles_exp}{\emph{Extent to which participants learn about other students communication styles (experience)}
+\item{cs_learn_different_styles_exp}{\emph{Extent to which participants learn about other students' communication styles (experience)}
 | 1 ("not at all") to 6 ("very much")}
 }
 }
@@ -37,10 +38,11 @@ Global Education Profiler (\url{https://warwick.ac.uk/gep})
 gep
 }
 \description{
-A dataset containing information about students' \emph{social integration (si)} experience at
-their Higher Education Institutions and their \emph{communication skills (cs)} development.
-For \emph{cs}, scores of 'actualy experience' and 'importance to me' are available. This
-dataset only contains a random sample of 300 observations out of well over 12,000 students
-as of August 2021.
+A dataset containing information about students' \emph{social integration (si)}
+experience at their Higher Education Institutions and their
+\emph{communication skills (cs)} development. For \emph{cs}, scores for both
+'actual experience' (\code{_exp}) and 'importance to me' (\code{_imp}) are
+available. This dataset only contains a random sample of 300 observations out
+of well over 12,000 students as of August 2021.
 }
 \keyword{datasets}

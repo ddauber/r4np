@@ -3,38 +3,44 @@
 \docType{data}
 \name{covid}
 \alias{covid}
-\title{COVID-19 DATA}
+\title{COVID-19 data}
 \format{
 A data frame with 142674 rows and 17 variables:
 \describe{
 \item{date_reported}{Date when cases, deaths, PHSM, etc. were reported}
-\item{iso3}{ISO three-digit country identifier}
+\item{iso3}{Three-letter ISO 3166-1 country code}
 \item{country}{Name of country}
-\item{new_cases}{# of new COVID cases}
-\item{cumulative_cases}{Total number of COVID cases}
-\item{cumulative_deaths}{Total number of deaths due to COVID}
-\item{fully_vaccinated}{Total number of fully vaccinated people}
-\item{masks}{Index of mask measures implemented (0-100)}
-\item{travel}{Index of travel measures implemented (0-100)}
-\item{gatherings}{Index of gathering measures implemented (0-100)}
-\item{schools}{Index of school measures implemented (0-100)}
-\item{businesses}{Index of business measures implemented (0-100)}
-\item{movements}{Index of movement measures implemented (0-100)}
-\item{global_index}{Global index of overall measures implemented (0-100)}
-\item{measures_in_place}{Lists all measures in place according to WHO taxanomy}
-\item{region}{Region a country is located in (WHO classification)}
-\item{population}{Population of a country as of 2016}
+\item{new_cases}{Number of new COVID-19 cases reported on that day. Negative
+values reflect corrections to previously reported figures.}
+\item{cumulative_cases}{Total number of COVID-19 cases to date}
+\item{cumulative_deaths}{Total number of deaths due to COVID-19 to date}
+\item{fully_vaccinated}{Total number of fully vaccinated people (as of the
+date of download)}
+\item{masks}{Severity index of mask measures in place}
+\item{travel}{Severity index of travel measures in place}
+\item{gatherings}{Severity index of measures limiting gatherings}
+\item{schools}{Severity index of school measures in place}
+\item{businesses}{Severity index of business measures in place}
+\item{movements}{Severity index of measures restricting movement}
+\item{global_index}{Global severity index of all measures in place. Higher
+values on all severity indices indicate stricter measures.}
+\item{measures_in_place}{Lists all measures in place according to the WHO taxonomy}
+\item{region}{WHO region a country is located in}
+\item{population}{Population of a country in 2016 (WHO estimate)}
 }
 }
 \source{
-World Health Organisation (WHO). Dataset retrieved on 2nd February 2023 from: \url{https://covid19.who.int/info/}.
-WHO data is licensed under Creative Commons Attribution 4.0 International License (CC BY 4.0).
+World Health Organization (WHO). Data retrieved on 27 August 2021 from
+\url{https://covid19.who.int/info/}. WHO data is licensed under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0).
 }
 \usage{
 covid
 }
 \description{
-A dataset which contains COVID cases and deaths, vaccination information and public
-health social measures (PHSM) for each country covered by the WHO.
+A dataset which contains daily COVID-19 cases and deaths, vaccination
+information and public health and social measures (PHSM) for each country
+covered by the World Health Organization (WHO). The data cover the period
+from 3 January 2020 to 26 August 2021.
 }
 \keyword{datasets}
