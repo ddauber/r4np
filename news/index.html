@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">r4np</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.2.1.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.3.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -36,10 +36,23 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="development version" id="r4np-development-version">r4np (development version)<a class="anchor" aria-label="anchor" href="#r4np-development-version"></a></h2>
+<h2 class="pkg-version" data-toc-text="1.3.0" id="r4np-130">r4np 1.3.0<a class="anchor" aria-label="anchor" href="#r4np-130"></a></h2>
+<div class="section level3">
+<h3 id="deprecations-1-3-0">Deprecations<a class="anchor" aria-label="anchor" href="#deprecations-1-3-0"></a></h3>
 <ul><li>
-<code><a href="../reference/ntest.html">ntest()</a></code>, <code><a href="../reference/ntest_by.html">ntest_by()</a></code> and <code><a href="../reference/vtest.html">vtest()</a></code> are deprecated. They have moved to the tidycomp package, which offers improved versions with better normality checks: use <code>tidycomp::ntest()</code>, <code>tidycomp::ntest_by()</code> and <code>tidycomp::vtest()</code> instead. They still work in r4np but now show a deprecation warning (via lifecycle, once every 8 hours) and will be removed in a future release.</li>
+<code><a href="../reference/ntest.html">ntest()</a></code>, <code><a href="../reference/ntest_by.html">ntest_by()</a></code> and <code><a href="../reference/vtest.html">vtest()</a></code> are deprecated and will be removed in a future release. They have moved to the tidycomp package, which offers improved versions with better normality checks: use <code>tidycomp::ntest()</code>, <code>tidycomp::ntest_by()</code> and <code>tidycomp::vtest()</code> instead. Until then they still work in r4np but show a deprecation warning once every 8 hours.</li>
 </ul></div>
+<div class="section level3">
+<h3 id="improvements-1-3-0">Improvements<a class="anchor" aria-label="anchor" href="#improvements-1-3-0"></a></h3>
+<ul><li>
+<code><a href="../reference/create_project_folder.html">create_project_folder()</a></code> now reports accurately what it did. It lists only the folders it actually created, says which folders already existed and were left untouched, and stops with an error if a folder could not be created (e.g. because of missing write permissions). Messages now use cli. It also returns the names of the created folders invisibly.</li>
+</ul></div>
+<div class="section level3">
+<h3 id="documentation-1-3-0">Documentation<a class="anchor" aria-label="anchor" href="#documentation-1-3-0"></a></h3>
+<ul><li><p>Corrected the documentation of many datasets so it matches the data: numbers of rows and variables, descriptions of variables and their scales, factor levels, and the direction of derived scores (e.g. in <code>eqls</code>, <code>eqls_2011</code>, <code>pplnat</code>, <code>covid</code>, <code>wvs_waves</code> and <code>reading_time</code>). Also fixed typos throughout.</p></li>
+<li><p>The README now recommends installing r4np from R-universe, which provides pre-built binaries for Windows and macOS.</p></li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="1.2.1" id="r4np-121">r4np 1.2.1<a class="anchor" aria-label="anchor" href="#r4np-121"></a></h2>
 <ul><li>

@@ -1,16 +1,37 @@
 # Changelog
 
-## r4np (development version)
+## r4np 1.3.0
+
+### Deprecations
 
 - [`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md),
   [`ntest_by()`](https://ddauber.github.io/r4np/reference/ntest_by.md)
   and [`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md) are
-  deprecated. They have moved to the tidycomp package, which offers
-  improved versions with better normality checks: use
-  `tidycomp::ntest()`, `tidycomp::ntest_by()` and `tidycomp::vtest()`
-  instead. They still work in r4np but now show a deprecation warning
-  (via lifecycle, once every 8 hours) and will be removed in a future
-  release.
+  deprecated and will be removed in a future release. They have moved to
+  the tidycomp package, which offers improved versions with better
+  normality checks: use `tidycomp::ntest()`, `tidycomp::ntest_by()` and
+  `tidycomp::vtest()` instead. Until then they still work in r4np but
+  show a deprecation warning once every 8 hours.
+
+### Improvements
+
+- [`create_project_folder()`](https://ddauber.github.io/r4np/reference/create_project_folder.md)
+  now reports accurately what it did. It lists only the folders it
+  actually created, says which folders already existed and were left
+  untouched, and stops with an error if a folder could not be created
+  (e.g. because of missing write permissions). Messages now use cli. It
+  also returns the names of the created folders invisibly.
+
+### Documentation
+
+- Corrected the documentation of many datasets so it matches the data:
+  numbers of rows and variables, descriptions of variables and their
+  scales, factor levels, and the direction of derived scores (e.g. in
+  `eqls`, `eqls_2011`, `pplnat`, `covid`, `wvs_waves` and
+  `reading_time`). Also fixed typos throughout.
+
+- The README now recommends installing r4np from R-universe, which
+  provides pre-built binaries for Windows and macOS.
 
 ## r4np 1.2.1
 
