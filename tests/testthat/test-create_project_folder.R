@@ -1,19 +1,42 @@
-test_that("create_project_folder creates directories", {
-  create_project_folder()
+dirs <- c(
+  "00_raw_data",
+  "01_tidy_data",
+  "02_r_scripts",
+  "03_plots",
+  "04_reports",
+  "99_other"
+)
 
-  # Check that the directories were created
-  expect_true(dir.exists("00_raw_data"))
-  expect_true(dir.exists("01_tidy_data"))
-  expect_true(dir.exists("02_r_scripts"))
-  expect_true(dir.exists("03_plots"))
-  expect_true(dir.exists("04_reports"))
-  expect_true(dir.exists("99_other"))
+test_that("create_project_folder creates all directories", {
+  withr::local_dir(withr::local_tempdir())
 
-  # Clean up by removing the directories
-  unlink("00_raw_data", recursive = TRUE)
-  unlink("01_tidy_data", recursive = TRUE)
-  unlink("02_r_scripts", recursive = TRUE)
-  unlink("03_plots", recursive = TRUE)
-  unlink("04_reports", recursive = TRUE)
-  unlink("99_other", recursive = TRUE)
+  expect_message(created <- create_project_folder(), "Created 6 folders")
+
+  expect_true(all(dir.exists(dirs)))
+  expect_identical(created, dirs)
+})
+
+test_that("create_project_folder leaves existing directories alone", {
+  withr::local_dir(withr::local_tempdir())
+  dir.create("00_raw_data")
+  writeLines("keep me", file.path("00_raw_data", "data.csv"))
+
+  expect_message(
+    expect_message(created <- create_project_folder(), "Created 5 folders"),
+    "1 folder already existed"
+  )
+
+  expect_identical(created, dirs[-1])
+  expect_true(file.exists(file.path("00_raw_data", "data.csv")))
+})
+
+test_that("create_project_folder does not claim to create anything on a rerun", {
+  withr::local_dir(withr::local_tempdir())
+  suppressMessages(create_project_folder())
+
+  msgs <- testthat::capture_messages(created <- create_project_folder())
+
+  expect_length(created, 0)
+  expect_false(any(grepl("Created", msgs)))
+  expect_true(any(grepl("6 folders already existed", msgs)))
 })

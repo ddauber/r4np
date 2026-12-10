@@ -6,10 +6,33 @@
 \usage{
 create_project_folder()
 }
+\value{
+Called for its side effect of creating folders. Invisibly returns
+a character vector with the names of the folders that were created
+(empty if all folders already existed).
+}
 \description{
-Automatically create folders for a project
+Creates a standard folder structure for a research project in
+the working directory of your R session. The following folders are
+created:
+\itemize{
+\item \verb{00_raw_data}
+\item \verb{01_tidy_data}
+\item \verb{02_r_scripts}
+\item \verb{03_plots}
+\item \verb{04_reports}
+\item \verb{99_other}
+}
 }
 \details{
-Automatically generate a project
-folder structure in the working directory of your R session.
+Folders that already exist are left untouched, so it is safe to
+run the function more than once. Use \code{\link[=getwd]{getwd()}} to check which folder
+your R session is currently working in. If you work with RStudio
+projects, this is the folder of your project.
+}
+\examples{
+# Create the folders in a temporary directory
+old_wd <- setwd(tempdir())
+create_project_folder()
+setwd(old_wd)
 }

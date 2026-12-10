@@ -14,7 +14,6 @@ BugReports: https://github.com/ddauber/r4np/issues
 Depends: 
     R (>= 4.2.0)
 Imports:
-    base,
     broom,
     cli,
     dplyr,
