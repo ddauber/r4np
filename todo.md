@@ -29,12 +29,13 @@ now they keep working but warn that they will be removed.
   removal.
 - The install hint is `pak::pak("ddauber/tidycomp")` (roxygen and
   `details` in all three functions): change it to
-  `install.packages("tidycomp")` once tidycomp is on CRAN. If r4np's next
-  release isn't 1.3.0, update `when` too.
+  `install.packages("tidycomp")` once tidycomp is on CRAN.
 
-**Open:** when to remove them for good (not before tidycomp is on CRAN and
-the book points to it); whether r4np goes to CRAN with the warning or without
-the functions. Open decisions in tidycomp: long-term names, Levene centre
+**Decided (10 Dec 2026):** r4np 1.3.0 is released (GitHub/R-universe) with
+the three functions deprecated. They are removed in the next release, which
+also adds a new dataset, and that release, without the functions, is the one
+submitted to CRAN. Before removing, check that tidycomp is installable for
+students and that the book is ready (1c). Open decisions in tidycomp: long-term names, Levene centre
 (median in r4np, mean in `run_diagnostics()`), normality output.
 
 ### 1a. Before removing
@@ -137,8 +138,8 @@ Remaining:
       wording, `@return` on every exported function, no examples that write
       to the user's directory, URLs valid (`urlchecker::url_check()`), and a
       `cran-comments.md`.
-- [ ] Bump the version from 1.2.1.9000 to the release version and update
-      NEWS.md.
+- [ ] Bump the version from 1.3.0 (released on GitHub, 10 Dec 2026) to the
+      release version and update NEWS.md.
 - [ ] Submit with `devtools::submit_cran()`.
 
 Do section 1 before submitting.
