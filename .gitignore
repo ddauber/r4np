@@ -9,3 +9,5 @@ docs
 visual_assets
 inst/tutorials/*.html
 CLAUDE.md
+/doc/
+/Meta/

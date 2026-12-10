@@ -30,12 +30,14 @@ Suggests:
     exact2x2,
     ggdist,
     ggforce,
+    ggplot2,
     ggmosaic2,
     gradethis,
     ggraph,
     ggridges,
     janitor,
     jtools,
+    knitr,
     lavaan,
     learnr,
     lubridate,
@@ -65,6 +67,7 @@ Suggests:
     withr,
     wordcloud
 Additional_repositories: https://rstudio.r-universe.dev
+VignetteBuilder: knitr
 Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.1.0
