@@ -17,6 +17,9 @@ knitr::opts_chunk$set(
 
 has_ggplot2 <- requireNamespace("ggplot2", quietly = TRUE)
 
+# The deprecation is explained in the text; keep the output clean
+options(lifecycle_verbosity = "quiet")
+
 # Format a p-value for use in the text
 fmt_p <- function(p) {
   if (p < 0.001) "< .001" else paste("=", sub("^0", "", sprintf("%.3f", p)))
@@ -31,6 +34,8 @@ library(dplyr)
 ```{r, include = FALSE, eval = has_ggplot2}
 library(ggplot2)
 ```
+
+> **Note:** `ntest()`, `ntest_by()` and `vtest()` are deprecated and will be removed from r4np in a future release. They have moved to the [tidycomp](https://ddauber.github.io/tidycomp/) package, which offers improved versions with better normality checks. Until then they still work in r4np but show a deprecation warning once every 8 hours. You can install tidycomp with `pak::pak("ddauber/tidycomp")`.
 
 ## Why bother checking assumptions?
 

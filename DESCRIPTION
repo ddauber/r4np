@@ -17,6 +17,7 @@ Imports:
     broom,
     cli,
     dplyr,
+    lifecycle,
     purrr,
     stats,
     tibble,

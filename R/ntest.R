@@ -1,6 +1,13 @@
 #' Perform normality test for multiple variables at once
 #'
-#' @description This function performs a Shapiro-Wilk normality test on multiple
+#' @description
+#' `r lifecycle::badge("deprecated")`
+#'
+#' `ntest()` is deprecated and will be removed from r4np in a future release.
+#'  Please use `tidycomp::ntest()` instead, which offers better normality
+#'  checks. Install tidycomp with `pak::pak("ddauber/tidycomp")`.
+#'
+#' This function performs a Shapiro-Wilk normality test on multiple
 #'  variables in a dataframe. It returns the results in a tidy format.
 #' @family assumption tests
 #' @param df A dataframe containing the data to be tested. It can be supplied
@@ -39,10 +46,18 @@
 #' @importFrom tibble enframe
 #' @importFrom broom tidy
 #' @importFrom cli cli_abort cli_inform
+#' @importFrom lifecycle deprecate_warn
 #' @importFrom stats shapiro.test
 #'
 #' @export
 ntest <- function(df, cols) {
+
+  lifecycle::deprecate_warn(
+    when = "1.3.0",
+    what = "ntest()",
+    with = "tidycomp::ntest()",
+    details = "tidycomp offers better normality checks. Install it with `pak::pak(\"ddauber/tidycomp\")`."
+  )
 
   # Check inputs
   check_df(df)

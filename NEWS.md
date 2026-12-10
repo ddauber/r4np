@@ -1,5 +1,12 @@
 # r4np (development version)
 
+* `ntest()`, `ntest_by()` and `vtest()` are deprecated. They have moved to
+  the tidycomp package, which offers improved versions with better normality
+  checks: use `tidycomp::ntest()`, `tidycomp::ntest_by()` and
+  `tidycomp::vtest()` instead. They still work in r4np but now show a
+  deprecation warning (via lifecycle, once every 8 hours) and will be removed
+  in a future release.
+
 # r4np 1.2.1
 
 * `install_r4np()` has been redesigned:

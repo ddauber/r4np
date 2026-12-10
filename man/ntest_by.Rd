@@ -28,6 +28,12 @@ grouping variable(s) and the columns \code{variable}, \code{statistic}, \code{p.
 and \code{method}.
 }
 \description{
+\ifelse{html}{\href{https://lifecycle.r-lib.org/articles/stages.html#deprecated}{\figure{lifecycle-deprecated.svg}{options: alt='[Deprecated]'}}}{\strong{[Deprecated]}}
+
+\code{ntest_by()} is deprecated and will be removed from r4np in a future release.
+Please use \code{tidycomp::ntest_by()} instead, which offers better normality
+checks. Install tidycomp with \code{pak::pak("ddauber/tidycomp")}.
+
 This function performs a Shapiro-Wilk normality test on multiple
 variables in a dataframe by groups.
 }

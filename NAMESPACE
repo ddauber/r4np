@@ -17,6 +17,7 @@ importFrom(dplyr,
   mutate,
   select
 )
+importFrom(lifecycle,deprecate_warn)
 importFrom(purrr,
   map,
   map_int,

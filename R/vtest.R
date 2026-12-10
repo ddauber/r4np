@@ -1,6 +1,13 @@
 #' Test homogeneity of variance for multiple variables at once
 #'
-#' @description This function performs Levene's test for homogeneity of
+#' @description
+#' `r lifecycle::badge("deprecated")`
+#'
+#' `vtest()` is deprecated and will be removed from r4np in a future release.
+#'  Please use `tidycomp::vtest()` instead: tidycomp is the new home of
+#'  r4np's assumption tests. Install tidycomp with `pak::pak("ddauber/tidycomp")`.
+#'
+#' This function performs Levene's test for homogeneity of
 #'   variance on multiple variables in a dataframe. For each variable, it tests
 #'   whether the variance is the same in all groups. It returns the results in
 #'   a tidy format.
@@ -69,10 +76,18 @@
 #' @importFrom purrr map map_int map_lgl
 #' @importFrom tibble tibble
 #' @importFrom cli cli_abort cli_inform
+#' @importFrom lifecycle deprecate_warn
 #' @importFrom stats anova complete.cases lm median
 #'
 #' @export
 vtest <- function(df, cols, group, center = c("median", "mean")) {
+
+  lifecycle::deprecate_warn(
+    when = "1.3.0",
+    what = "vtest()",
+    with = "tidycomp::vtest()",
+    details = "tidycomp is the new home of r4np's assumption tests. Install it with `pak::pak(\"ddauber/tidycomp\")`."
+  )
 
   # Check inputs
   check_df(df)

@@ -34,6 +34,12 @@ A tibble with one row per variable and the columns \code{variable},
 \code{p.value} and \code{method}.
 }
 \description{
+\ifelse{html}{\href{https://lifecycle.r-lib.org/articles/stages.html#deprecated}{\figure{lifecycle-deprecated.svg}{options: alt='[Deprecated]'}}}{\strong{[Deprecated]}}
+
+\code{vtest()} is deprecated and will be removed from r4np in a future release.
+Please use \code{tidycomp::vtest()} instead: tidycomp is the new home of
+r4np's assumption tests. Install tidycomp with \code{pak::pak("ddauber/tidycomp")}.
+
 This function performs Levene's test for homogeneity of
 variance on multiple variables in a dataframe. For each variable, it tests
 whether the variance is the same in all groups. It returns the results in
