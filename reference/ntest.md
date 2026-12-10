@@ -1,5 +1,11 @@
 # Perform normality test for multiple variables at once
 
+**\[deprecated\]**
+
+`ntest()` is deprecated and will be removed from r4np in a future
+release. Please use `tidycomp::ntest()` instead, which offers better
+normality checks. Install tidycomp with `pak::pak("ddauber/tidycomp")`.
+
 This function performs a Shapiro-Wilk normality test on multiple
 variables in a dataframe. It returns the results in a tidy format.
 
@@ -59,6 +65,10 @@ Other assumption tests:
 ``` r
 # Test a single variable
 ntest(df = mtcars, cols = mpg)
+#> Warning: `ntest()` was deprecated in r4np 1.3.0.
+#> ℹ Please use `tidycomp::ntest()` instead.
+#> ℹ tidycomp offers better normality checks. Install it with
+#>   `pak::pak("ddauber/tidycomp")`.
 #> # A tibble: 1 × 4
 #>   variable statistic p.value method                     
 #>   <chr>        <dbl>   <dbl> <chr>                      

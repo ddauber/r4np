@@ -31,12 +31,15 @@ pak::pak("ddauber/r4np")
   : Install and update all R packages used in the book
 - [`create_project_folder()`](https://ddauber.github.io/r4np/reference/create_project_folder.md)
   : Automatically create folders for a project
-- [`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md) :
-  Perform normality test for multiple variables at once
-- [`ntest_by()`](https://ddauber.github.io/r4np/reference/ntest_by.md) :
-  Perform normality test for multiple variables by groups
-- [`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md) : Test
-  homogeneity of variance for multiple variables at once
+- [`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md)
+  **\[deprecated\]** : Perform normality test for multiple variables at
+  once
+- [`ntest_by()`](https://ddauber.github.io/r4np/reference/ntest_by.md)
+  **\[deprecated\]** : Perform normality test for multiple variables by
+  groups
+- [`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md)
+  **\[deprecated\]** : Test homogeneity of variance for multiple
+  variables at once
 
 ## Datasets
 

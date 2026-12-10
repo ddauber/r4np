@@ -1,5 +1,12 @@
 # Test homogeneity of variance for multiple variables at once
 
+**\[deprecated\]**
+
+`vtest()` is deprecated and will be removed from r4np in a future
+release. Please use `tidycomp::vtest()` instead: tidycomp is the new
+home of r4np's assumption tests. Install tidycomp with
+`pak::pak("ddauber/tidycomp")`.
+
 This function performs Levene's test for homogeneity of variance on
 multiple variables in a dataframe. For each variable, it tests whether
 the variance is the same in all groups. It returns the results in a tidy
@@ -91,6 +98,10 @@ Other assumption tests:
 ``` r
 # Compare the variance of mpg across the groups of cyl
 vtest(df = mtcars, cols = mpg, group = cyl)
+#> Warning: `vtest()` was deprecated in r4np 1.3.0.
+#> ℹ Please use `tidycomp::vtest()` instead.
+#> ℹ tidycomp is the new home of r4np's assumption tests. Install it with
+#>   `pak::pak("ddauber/tidycomp")`.
 #> # A tibble: 1 × 6
 #>   variable statistic   df1   df2 p.value method                         
 #>   <chr>        <dbl> <int> <int>   <dbl> <chr>                          

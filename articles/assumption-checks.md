@@ -6,6 +6,17 @@ library(r4np)
 library(dplyr)
 ```
 
+> **Note:**
+> [`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md),
+> [`ntest_by()`](https://ddauber.github.io/r4np/reference/ntest_by.md)
+> and [`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md) are
+> deprecated and will be removed from r4np in a future release. They
+> have moved to the [tidycomp](https://ddauber.github.io/tidycomp/)
+> package, which offers improved versions with better normality checks.
+> Until then they still work in r4np but show a deprecation warning once
+> every 8 hours. You can install tidycomp with
+> `pak::pak("ddauber/tidycomp")`.
+
 ## Why bother checking assumptions?
 
 Many of the tests you will use to compare groups, e.g. the t-test or the

@@ -2,6 +2,16 @@
 
 ## r4np (development version)
 
+- [`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md),
+  [`ntest_by()`](https://ddauber.github.io/r4np/reference/ntest_by.md)
+  and [`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md) are
+  deprecated. They have moved to the tidycomp package, which offers
+  improved versions with better normality checks: use
+  `tidycomp::ntest()`, `tidycomp::ntest_by()` and `tidycomp::vtest()`
+  instead. They still work in r4np but now show a deprecation warning
+  (via lifecycle, once every 8 hours) and will be removed in a future
+  release.
+
 ## r4np 1.2.1
 
 - [`install_r4np()`](https://ddauber.github.io/r4np/reference/install_r4np.md)

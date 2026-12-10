@@ -10,32 +10,36 @@ Last updated: 10 Dec 2026
 
 ## 1. Remove the assumption tests (`ntest()`, `ntest_by()`, `vtest()`)
 
-**Decision (9 Dec 2026):** the normality tests
+**Decision (9 Dec 2026, revised 10 Dec 2026):** the normality tests
 ([`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md),
 [`ntest_by()`](https://ddauber.github.io/r4np/reference/ntest_by.md))
 and Levene’s test
 ([`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md)) move to
-**tidycomp**, which becomes their long-term home. They are removed from
-r4np **entirely** before the first CRAN submission, without a
-deprecation period.
+**tidycomp**, which becomes their long-term home. They are retired from
+r4np **slowly**: for now they keep working but warn that they will be
+removed.
 
-**Why:** r4np has never been on CRAN, so no released version depends on
-these functions, and a leaner first submission is easier to get through
-review.
+**Done (10 Dec 2026):** - tidycomp has copied all three (same names,
+arguments and results), in `../tidycomp/R/assumption-tests.R`. tidycomp
+is not on CRAN yet. - r4np: each function calls
+`lifecycle::deprecate_warn("1.3.0", ..., with = "tidycomp::<fn>()")`,
+which warns once every 8 hours per function and session. Each Rd page
+has the “deprecated” badge (`man/figures/lifecycle-deprecated.svg`) and
+a note; NEWS and the vignette have a note. lifecycle is in Imports.
+Tests of the three functions start with
+`withr::local_options(lifecycle_verbosity = "quiet")`;
+`test-deprecation.R` snapshots the warnings. The vignette sets the same
+option. Next lifecycle stage, if wanted: `deprecate_stop()` (error)
+before removal. - The install hint is `pak::pak("ddauber/tidycomp")`
+(roxygen and `details` in all three functions): change it to
+`install.packages("tidycomp")` once tidycomp is on CRAN. If r4np’s next
+release isn’t 1.3.0, update `when` too.
 
-**Blocked by:** tidycomp taking them over first, so nothing is lost.
-This is tracked in `../tidycomp/TODO.md` (“Take over r4np’s assumption
-tests”). Open decisions there: - names: keep
-[`ntest()`](https://ddauber.github.io/r4np/reference/ntest.md)/[`vtest()`](https://ddauber.github.io/r4np/reference/vtest.md)
-(the book uses them) or use tidycomp-style names; - Levene centre: r4np
-defaults to the median (Brown-Forsythe, as
-[`car::leveneTest()`](https://rdrr.io/pkg/car/man/leveneTest.html)),
-while tidycomp’s check uses the mean (as SPSS); - normality output:
-Shapiro-Wilk only, or with skewness and kurtosis.
-
-As of 10 Dec 2026, tidycomp (0.5.0.9000) does **not** export these
-functions yet. Its `run_diagnostics()` reports Shapiro-Wilk and Levene
-for information only.
+**Open:** when to remove them for good (not before tidycomp is on CRAN
+and the book points to it); whether r4np goes to CRAN with the warning
+or without the functions. Open decisions in tidycomp: long-term names,
+Levene centre (median in r4np, mean in `run_diagnostics()`), normality
+output.
 
 ### 1a. Before removing
 

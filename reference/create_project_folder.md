@@ -41,7 +41,7 @@ projects, this is the folder of your project.
 # Create the folders in a temporary directory
 old_wd <- setwd(tempdir())
 create_project_folder()
-#> ✔ Created 6 folders in /tmp/RtmpAf2hvr:
+#> ✔ Created 6 folders in /tmp/RtmpGNnkx8:
 #> • 00_raw_data
 #> • 01_tidy_data
 #> • 02_r_scripts
